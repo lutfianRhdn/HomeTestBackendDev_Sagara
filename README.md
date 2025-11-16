@@ -23,12 +23,12 @@ To install and run the HomeTestBackendDev_Sagara project locally, please follow 
 
 1. Clone the repository from GitHub:
 ```bash
-git clone https://github.com/lutfianrhdn/go-sagara.git
+git clone https://github.com/lutfianrhdn/HomeTestBackendDev_Sagara.git
 ```
 
 2. Navigate to the project directory:
 ```bash
-cd go-sagara
+cd HomeTestBackendDev_Sagara
 ```
 
 3. Copy example environment file to new file:
